@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthHub | Premium Healthcare</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Using Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Navigation -->
+        <nav class="glass-nav">
+            <div class="logo">HealthHub<span class="dot">.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#doctors">Doctors</a></li>
+                <li><button class="btn-primary" id="bookBtn">Book Now</button></li>
+            </ul>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="badge">New: Telemedicine Available</div>
+                <h1>Your Health, <br> <span class="gradient-text">Reimagined.</span></h1>
+                <p>Experience the future of healthcare with our premium integrated platform. Smart appointments, digital records, and world-class care.</p>
+                <div class="hero-actions">
+                    <button class="btn-primary large">Get Started</button>
+                    <button class="btn-secondary large">Learn More</button>
+                </div>
+                <div class="stats-row">
+                    <div class="stat">
+                        <span class="number">10k+</span>
+                        <span class="label">Patients</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">50+</span>
+                        <span class="label">Specialists</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">4.9</span>
+                        <span class="label">Rating</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card c1">
+                    <div class="icon">❤️</div>
+                    <div class="text">Heart Rate <br> <strong>72 bpm</strong></div>
+                </div>
+                <div class="floating-card c2">
+                    <div class="icon">📅</div>
+                    <div class="text">Next Visit <br> <strong>Tomorrow</strong></div>
+                </div>
+                <div class="circle-bg"></div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Comprehensive care for you and your family.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon-box">🩺</div>
+                    <h3>General Care</h3>
+                    <p>Routine checkups and preventive screening.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box">🧠</div>
+                    <h3>Neurology</h3>
+                    <p>Advanced diagnosis for neurological conditions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box">🦷</div>
+                    <h3>Dental</h3>
+                    <p>Complete dental care and cosmetic surgery.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box">👶</div>
+                    <h3>Pediatrics</h3>
+                    <p>Specialized care for infants and children.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Appointment Modal -->
+        <div id="bookingModal" class="modal hidden">
+            <div class="modal-content glass-panel">
+                <span class="close-btn">&times;</span>
+                <h2>Book Appointment</h2>
+                <form id="bookingForm">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Date</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Department</label>
+                        <select>
+                            <option>General Care</option>
+                            <option>Neurology</option>
+                            <option>Dental</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-primary full-width">Confirm Booking</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
